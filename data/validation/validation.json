@@ -1,0 +1,729 @@
+{
+  "generated_at": "2026-11-03T17:04:55.453749+00:00",
+  "passed": true,
+  "published": false,
+  "checks": [
+    {
+      "id": "layers",
+      "title": "Every layer has a source, an as-of date and at least half of last month's features",
+      "kind": "hard",
+      "status": "pass",
+      "detail": "63 layers (63 live)",
+      "items": []
+    },
+    {
+      "id": "demographics",
+      "title": "No demographic field feeds any score, ranking or value input",
+      "kind": "hard",
+      "status": "pass",
+      "detail": "3 score(s) declared",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "title": "No personal fields in published files",
+      "kind": "hard",
+      "status": "pass",
+      "detail": "12 published files scanned",
+      "items": []
+    },
+    {
+      "id": "apd_reconcile",
+      "title": "APD block-group counts add up to APD's total for the same period",
+      "kind": "hard",
+      "status": "pass",
+      "detail": "block groups in APD area 84,570; APD total 88,424 less 464 without a block group and 3,390 in block groups outside the APD area = 84,570",
+      "items": []
+    },
+    {
+      "id": "h3_stability",
+      "title": "Block-group rankings match H3 res-8 hexagons (Spearman ≥ 0.8)",
+      "kind": "soft",
+      "status": "pass",
+      "detail": "14 of 14 attributes at or above target",
+      "items": [
+        "bike_basket (access, 1,087 areas): 0.99",
+        "walk_basket (access, 596 areas): 0.97",
+        "bike_grocery (access, 1,147 areas): 0.96",
+        "walk_grocery (access, 951 areas): 0.95",
+        "bike_park (access, 1,161 areas): 0.87",
+        "walk_park (access, 1,106 areas): 0.87",
+        "bike_school (access, 1,159 areas): 0.91",
+        "walk_school (access, 1,066 areas): 0.91",
+        "transit_per_hour (access, 1,205 areas): 0.85",
+        "density_part1 (apd, 605 areas): 0.91",
+        "rate_part1 (apd, 601 areas): 0.85",
+        "rate_violent (apd, 601 areas): 0.87",
+        "flood_share_1pct (fema_nfhl, 1,194 areas): 0.82",
+        "rate_part1 (dps_agency, 1,200 areas): 0.93"
+      ]
+    },
+    {
+      "id": "runs",
+      "title": "Due adapters refreshed successfully",
+      "kind": "soft",
+      "status": "pass",
+      "detail": "nothing was due this month",
+      "items": []
+    },
+    {
+      "id": "site_state",
+      "title": "No layer shows test data or is out of date",
+      "kind": "soft",
+      "status": "pass",
+      "detail": "all live and current",
+      "items": []
+    },
+    {
+      "id": "hmda",
+      "title": "Tract appraisal-based values vs HMDA property values (Phase 2+)",
+      "kind": "soft",
+      "status": "skipped",
+      "detail": "not applicable yet",
+      "items": []
+    },
+    {
+      "id": "zip_medians",
+      "title": "ZIP medians vs Redfin/Zillow (Phase 2+)",
+      "kind": "soft",
+      "status": "skipped",
+      "detail": "not applicable yet",
+      "items": []
+    }
+  ],
+  "layers": [
+    {
+      "id": "access_basket_bike",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_basket_walk",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_grocery_bike",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_grocery_walk",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_park_bike",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_park_walk",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_school_bike",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_school_walk",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "access_transit",
+      "source": "access",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-28",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_age_18_34_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_age_18_34_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_age_65_plus_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_age_65_plus_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_bachelors_plus_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_bachelors_plus_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_family_children_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_family_children_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_hispanic_latino_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_hispanic_latino_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_age_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_age_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_gross_rent_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_gross_rent_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_home_value_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_home_value_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_household_income_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_household_income_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_year_built_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_median_year_built_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_aian_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_aian_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_asian_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_asian_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_black_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_black_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_nhpi_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_nhpi_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_some_other_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_some_other_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_two_or_more_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_two_or_more_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_white_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_nh_white_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_one_person_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_one_person_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_owner_occupied_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_owner_occupied_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_population_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_population_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_under_18_share_bg",
+      "source": "acs",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "acs_under_18_share_tract",
+      "source": "acs",
+      "features": 471,
+      "previous": null,
+      "as_of": "2024-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "apd_part1_density",
+      "source": "apd",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-09-30",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "apd_part1_rate",
+      "source": "apd",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-09-30",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "apd_violent_rate",
+      "source": "apd",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-09-30",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "block_groups",
+      "source": "areas",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2020-01-01",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "elections_president_2024",
+      "source": "elections",
+      "features": 553,
+      "previous": null,
+      "as_of": "2024-11-05",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "elections_turnout_2024",
+      "source": "elections",
+      "features": 553,
+      "previous": null,
+      "as_of": "2024-11-05",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "flood_share",
+      "source": "fema_nfhl",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2026-10-29",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "safety_agency_rate",
+      "source": "dps_agency",
+      "features": 1206,
+      "previous": null,
+      "as_of": "2025-12-31",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "school_campuses",
+      "source": "schools",
+      "features": 596,
+      "previous": null,
+      "as_of": "2026-10-25",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "school_district_ratings",
+      "source": "schools",
+      "features": 31,
+      "previous": null,
+      "as_of": "2026-10-25",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "school_districts",
+      "source": "schools",
+      "features": 31,
+      "previous": null,
+      "as_of": "2026-10-25",
+      "test_data": false,
+      "stale": false
+    },
+    {
+      "id": "tracts",
+      "source": "areas",
+      "features": 471,
+      "previous": null,
+      "as_of": "2020-01-01",
+      "test_data": false,
+      "stale": false
+    }
+  ],
+  "runs": [],
+  "baseline": {
+    "access_basket_bike": 1206,
+    "access_basket_walk": 1206,
+    "access_grocery_bike": 1206,
+    "access_grocery_walk": 1206,
+    "access_park_bike": 1206,
+    "access_park_walk": 1206,
+    "access_school_bike": 1206,
+    "access_school_walk": 1206,
+    "access_transit": 1206,
+    "acs_age_18_34_share_bg": 1206,
+    "acs_age_18_34_share_tract": 471,
+    "acs_age_65_plus_share_bg": 1206,
+    "acs_age_65_plus_share_tract": 471,
+    "acs_bachelors_plus_share_bg": 1206,
+    "acs_bachelors_plus_share_tract": 471,
+    "acs_family_children_share_bg": 1206,
+    "acs_family_children_share_tract": 471,
+    "acs_hispanic_latino_share_bg": 1206,
+    "acs_hispanic_latino_share_tract": 471,
+    "acs_median_age_bg": 1206,
+    "acs_median_age_tract": 471,
+    "acs_median_gross_rent_bg": 1206,
+    "acs_median_gross_rent_tract": 471,
+    "acs_median_home_value_bg": 1206,
+    "acs_median_home_value_tract": 471,
+    "acs_median_household_income_bg": 1206,
+    "acs_median_household_income_tract": 471,
+    "acs_median_year_built_bg": 1206,
+    "acs_median_year_built_tract": 471,
+    "acs_nh_aian_share_bg": 1206,
+    "acs_nh_aian_share_tract": 471,
+    "acs_nh_asian_share_bg": 1206,
+    "acs_nh_asian_share_tract": 471,
+    "acs_nh_black_share_bg": 1206,
+    "acs_nh_black_share_tract": 471,
+    "acs_nh_nhpi_share_bg": 1206,
+    "acs_nh_nhpi_share_tract": 471,
+    "acs_nh_some_other_share_bg": 1206,
+    "acs_nh_some_other_share_tract": 471,
+    "acs_nh_two_or_more_share_bg": 1206,
+    "acs_nh_two_or_more_share_tract": 471,
+    "acs_nh_white_share_bg": 1206,
+    "acs_nh_white_share_tract": 471,
+    "acs_one_person_share_bg": 1206,
+    "acs_one_person_share_tract": 471,
+    "acs_owner_occupied_share_bg": 1206,
+    "acs_owner_occupied_share_tract": 471,
+    "acs_population_bg": 1206,
+    "acs_population_tract": 471,
+    "acs_under_18_share_bg": 1206,
+    "acs_under_18_share_tract": 471,
+    "apd_part1_density": 1206,
+    "apd_part1_rate": 1206,
+    "apd_violent_rate": 1206,
+    "block_groups": 1206,
+    "elections_president_2024": 553,
+    "elections_turnout_2024": 553,
+    "flood_share": 1206,
+    "safety_agency_rate": 1206,
+    "school_campuses": 596,
+    "school_district_ratings": 31,
+    "school_districts": 31,
+    "tracts": 471
+  }
+}
