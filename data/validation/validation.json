@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-03T17:04:55.453749+00:00",
+  "generated_at": "2026-12-04T07:02:48.886860+00:00",
   "passed": true,
-  "published": false,
+  "published": true,
   "checks": [
     {
       "id": "layers",
@@ -32,7 +32,7 @@
       "title": "APD block-group counts add up to APD's total for the same period",
       "kind": "hard",
       "status": "pass",
-      "detail": "block groups in APD area 84,570; APD total 88,424 less 464 without a block group and 3,390 in block groups outside the APD area = 84,570",
+      "detail": "block groups in APD area 83,252; APD total 86,968 less 439 without a block group and 3,277 in block groups outside the APD area = 83,252",
       "items": []
     },
     {
@@ -53,7 +53,7 @@
         "transit_per_hour (access, 1,205 areas): 0.85",
         "density_part1 (apd, 605 areas): 0.91",
         "rate_part1 (apd, 601 areas): 0.85",
-        "rate_violent (apd, 601 areas): 0.87",
+        "rate_violent (apd, 601 areas): 0.86",
         "flood_share_1pct (fema_nfhl, 1,194 areas): 0.82",
         "rate_part1 (dps_agency, 1,200 areas): 0.93"
       ]
@@ -62,17 +62,31 @@
       "id": "runs",
       "title": "Due adapters refreshed successfully",
       "kind": "soft",
-      "status": "pass",
-      "detail": "nothing was due this month",
-      "items": []
+      "status": "warn",
+      "detail": "2 of 4 succeeded",
+      "items": [
+        "access: failed — previous data kept (ValueError: access: OSM download failed (URLError); HTTP 502)",
+        "fema_nfhl: failed — previous data kept (ValueError: nfhl_0: HTTP 500)"
+      ]
     },
     {
       "id": "site_state",
       "title": "No layer shows test data or is out of date",
       "kind": "soft",
-      "status": "pass",
-      "detail": "all live and current",
-      "items": []
+      "status": "warn",
+      "detail": "10 layer(s) to look at",
+      "items": [
+        "access_basket_bike: stale",
+        "access_basket_walk: stale",
+        "access_grocery_bike: stale",
+        "access_grocery_walk: stale",
+        "access_park_bike: stale",
+        "access_park_walk: stale",
+        "access_school_bike: stale",
+        "access_school_walk: stale",
+        "access_transit: stale",
+        "flood_share: stale"
+      ]
     },
     {
       "id": "hmda",
@@ -96,7 +110,7 @@
       "id": "access_basket_bike",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -105,7 +119,7 @@
       "id": "access_basket_walk",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -114,7 +128,7 @@
       "id": "access_grocery_bike",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -123,7 +137,7 @@
       "id": "access_grocery_walk",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -132,7 +146,7 @@
       "id": "access_park_bike",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -141,7 +155,7 @@
       "id": "access_park_walk",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -150,7 +164,7 @@
       "id": "access_school_bike",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -159,7 +173,7 @@
       "id": "access_school_walk",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -168,7 +182,7 @@
       "id": "access_transit",
       "source": "access",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-28",
       "test_data": false,
       "stale": false
@@ -177,7 +191,7 @@
       "id": "acs_age_18_34_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -186,7 +200,7 @@
       "id": "acs_age_18_34_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -195,7 +209,7 @@
       "id": "acs_age_65_plus_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -204,7 +218,7 @@
       "id": "acs_age_65_plus_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -213,7 +227,7 @@
       "id": "acs_bachelors_plus_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -222,7 +236,7 @@
       "id": "acs_bachelors_plus_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -231,7 +245,7 @@
       "id": "acs_family_children_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -240,7 +254,7 @@
       "id": "acs_family_children_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -249,7 +263,7 @@
       "id": "acs_hispanic_latino_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -258,7 +272,7 @@
       "id": "acs_hispanic_latino_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -267,7 +281,7 @@
       "id": "acs_median_age_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -276,7 +290,7 @@
       "id": "acs_median_age_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -285,7 +299,7 @@
       "id": "acs_median_gross_rent_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -294,7 +308,7 @@
       "id": "acs_median_gross_rent_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -303,7 +317,7 @@
       "id": "acs_median_home_value_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -312,7 +326,7 @@
       "id": "acs_median_home_value_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -321,7 +335,7 @@
       "id": "acs_median_household_income_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -330,7 +344,7 @@
       "id": "acs_median_household_income_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -339,7 +353,7 @@
       "id": "acs_median_year_built_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -348,7 +362,7 @@
       "id": "acs_median_year_built_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -357,7 +371,7 @@
       "id": "acs_nh_aian_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -366,7 +380,7 @@
       "id": "acs_nh_aian_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -375,7 +389,7 @@
       "id": "acs_nh_asian_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -384,7 +398,7 @@
       "id": "acs_nh_asian_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -393,7 +407,7 @@
       "id": "acs_nh_black_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -402,7 +416,7 @@
       "id": "acs_nh_black_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -411,7 +425,7 @@
       "id": "acs_nh_nhpi_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -420,7 +434,7 @@
       "id": "acs_nh_nhpi_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -429,7 +443,7 @@
       "id": "acs_nh_some_other_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -438,7 +452,7 @@
       "id": "acs_nh_some_other_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -447,7 +461,7 @@
       "id": "acs_nh_two_or_more_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -456,7 +470,7 @@
       "id": "acs_nh_two_or_more_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -465,7 +479,7 @@
       "id": "acs_nh_white_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -474,7 +488,7 @@
       "id": "acs_nh_white_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -483,7 +497,7 @@
       "id": "acs_one_person_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -492,7 +506,7 @@
       "id": "acs_one_person_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -501,7 +515,7 @@
       "id": "acs_owner_occupied_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -510,7 +524,7 @@
       "id": "acs_owner_occupied_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -519,7 +533,7 @@
       "id": "acs_population_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -528,7 +542,7 @@
       "id": "acs_population_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -537,7 +551,7 @@
       "id": "acs_under_18_share_bg",
       "source": "acs",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -546,7 +560,7 @@
       "id": "acs_under_18_share_tract",
       "source": "acs",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2024-12-31",
       "test_data": false,
       "stale": false
@@ -555,8 +569,8 @@
       "id": "apd_part1_density",
       "source": "apd",
       "features": 1206,
-      "previous": null,
-      "as_of": "2026-09-30",
+      "previous": 1206,
+      "as_of": "2026-11-30",
       "test_data": false,
       "stale": false
     },
@@ -564,8 +578,8 @@
       "id": "apd_part1_rate",
       "source": "apd",
       "features": 1206,
-      "previous": null,
-      "as_of": "2026-09-30",
+      "previous": 1206,
+      "as_of": "2026-11-30",
       "test_data": false,
       "stale": false
     },
@@ -573,8 +587,8 @@
       "id": "apd_violent_rate",
       "source": "apd",
       "features": 1206,
-      "previous": null,
-      "as_of": "2026-09-30",
+      "previous": 1206,
+      "as_of": "2026-11-30",
       "test_data": false,
       "stale": false
     },
@@ -582,7 +596,7 @@
       "id": "block_groups",
       "source": "areas",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2020-01-01",
       "test_data": false,
       "stale": false
@@ -591,7 +605,7 @@
       "id": "elections_president_2024",
       "source": "elections",
       "features": 553,
-      "previous": null,
+      "previous": 553,
       "as_of": "2024-11-05",
       "test_data": false,
       "stale": false
@@ -600,7 +614,7 @@
       "id": "elections_turnout_2024",
       "source": "elections",
       "features": 553,
-      "previous": null,
+      "previous": 553,
       "as_of": "2024-11-05",
       "test_data": false,
       "stale": false
@@ -609,7 +623,7 @@
       "id": "flood_share",
       "source": "fema_nfhl",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2026-10-29",
       "test_data": false,
       "stale": false
@@ -618,7 +632,7 @@
       "id": "safety_agency_rate",
       "source": "dps_agency",
       "features": 1206,
-      "previous": null,
+      "previous": 1206,
       "as_of": "2025-12-31",
       "test_data": false,
       "stale": false
@@ -627,7 +641,7 @@
       "id": "school_campuses",
       "source": "schools",
       "features": 596,
-      "previous": null,
+      "previous": 596,
       "as_of": "2026-10-25",
       "test_data": false,
       "stale": false
@@ -636,7 +650,7 @@
       "id": "school_district_ratings",
       "source": "schools",
       "features": 31,
-      "previous": null,
+      "previous": 31,
       "as_of": "2026-10-25",
       "test_data": false,
       "stale": false
@@ -645,7 +659,7 @@
       "id": "school_districts",
       "source": "schools",
       "features": 31,
-      "previous": null,
+      "previous": 31,
       "as_of": "2026-10-25",
       "test_data": false,
       "stale": false
@@ -654,13 +668,50 @@
       "id": "tracts",
       "source": "areas",
       "features": 471,
-      "previous": null,
+      "previous": 471,
       "as_of": "2020-01-01",
       "test_data": false,
       "stale": false
     }
   ],
-  "runs": [],
+  "runs": [
+    {
+      "adapter": "access",
+      "reason": "last live success 2026-10-28",
+      "status": "failed",
+      "rows": 0,
+      "calls": 1,
+      "run_id": "20261204T070106Z-ddc11c",
+      "error": "ValueError: access: OSM download failed (URLError); HTTP 502"
+    },
+    {
+      "adapter": "apd",
+      "reason": "last live success 2026-10-25",
+      "status": "success",
+      "rows": 1210,
+      "calls": 4,
+      "run_id": "20261204T070107Z-126bc9",
+      "error": null
+    },
+    {
+      "adapter": "fema_nfhl",
+      "reason": "last live success 2026-10-29",
+      "status": "failed",
+      "rows": 0,
+      "calls": 2,
+      "run_id": "20261204T070125Z-f5d0fd",
+      "error": "ValueError: nfhl_0: HTTP 500"
+    },
+    {
+      "adapter": "fhfa_hpi",
+      "reason": "last live success 2026-10-28",
+      "status": "success",
+      "rows": 143,
+      "calls": 1,
+      "run_id": "20261204T070247Z-e77b91",
+      "error": null
+    }
+  ],
   "baseline": {
     "access_basket_bike": 1206,
     "access_basket_walk": 1206,
